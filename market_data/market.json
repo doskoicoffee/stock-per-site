@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 02:38 JST",
+  "updated_at": "2026-12-07 05:38 JST",
   "days": 183,
   "series": [
     {
@@ -3607,9 +3607,9 @@
       "label": "ユーロ/円",
       "unit": "JPY per EUR",
       "summary": {
-        "latest": 173.25,
-        "change": -0.767,
-        "change_pct": -0.441
+        "latest": 173.721,
+        "change": -0.296,
+        "change_pct": -0.17
       },
       "data": [
         {
@@ -4133,8 +4133,8 @@
           "value": 174.017
         },
         {
-          "date": "2026-12-05",
-          "value": 173.25
+          "date": "2026-12-06",
+          "value": 173.721
         }
       ]
     },
@@ -4143,9 +4143,9 @@
       "label": "ユーロ/米ドル",
       "unit": "USD per EUR",
       "summary": {
-        "latest": 1.081,
-        "change": -0.003,
-        "change_pct": -0.285
+        "latest": 1.082,
+        "change": 0.001,
+        "change_pct": 0.097
       },
       "data": [
         {
@@ -4667,6 +4667,10 @@
         {
           "date": "2026-12-04",
           "value": 1.081
+        },
+        {
+          "date": "2026-12-06",
+          "value": 1.082
         }
       ]
     },
@@ -6234,7 +6238,7 @@
   "news": [],
   "summary": {
     "text": null,
-    "generated_at": "2026-12-07 02:38 JST",
+    "generated_at": "2026-12-07 05:38 JST",
     "error": null
   },
   "notes": {
