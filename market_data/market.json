@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 11:07 JST",
+  "updated_at": "2026-12-12 14:55 JST",
   "days": 183,
   "series": [
     {
@@ -2047,9 +2047,9 @@
       "label": "NASDAQ",
       "unit": "Index",
       "summary": {
-        "latest": 23334.34,
-        "change": -729.04,
-        "change_pct": -3.03
+        "latest": 23587.96,
+        "change": 253.62,
+        "change_pct": 1.087
       },
       "data": [
         {
@@ -2555,6 +2555,10 @@
         {
           "date": "2026-12-10",
           "value": 23334.34
+        },
+        {
+          "date": "2026-12-11",
+          "value": 23587.96
         }
       ]
     },
@@ -4703,9 +4707,9 @@
       "label": "WTI原油",
       "unit": "USD/barrel",
       "summary": {
-        "latest": 76.95,
-        "change": -4.96,
-        "change_pct": -6.055
+        "latest": 77.2,
+        "change": -4.71,
+        "change_pct": -5.75
       },
       "data": [
         {
@@ -5214,7 +5218,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 76.95
+          "value": 77.2
         }
       ]
     },
@@ -5223,9 +5227,9 @@
       "label": "金",
       "unit": "USD/oz",
       "summary": {
-        "latest": 3753.4,
-        "change": 7.6,
-        "change_pct": 0.203
+        "latest": 3743.7,
+        "change": -2.1,
+        "change_pct": -0.056
       },
       "data": [
         {
@@ -5734,7 +5738,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 3753.4
+          "value": 3743.7
         }
       ]
     },
@@ -5743,9 +5747,9 @@
       "label": "銀",
       "unit": "USD/oz",
       "summary": {
-        "latest": 43.885,
-        "change": -0.018,
-        "change_pct": -0.041
+        "latest": 43.292,
+        "change": -0.611,
+        "change_pct": -1.392
       },
       "data": [
         {
@@ -6254,7 +6258,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 43.885
+          "value": 43.292
         }
       ]
     }
@@ -6274,7 +6278,7 @@
   "news": [],
   "summary": {
     "text": null,
-    "generated_at": "2026-12-12 11:07 JST",
+    "generated_at": "2026-12-12 14:55 JST",
     "error": null
   },
   "notes": {
