@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 09:52 JST",
+  "updated_at": "2026-12-13 14:42 JST",
   "days": 183,
   "series": [
     {
@@ -5707,9 +5707,9 @@
       "label": "銀",
       "unit": "USD/oz",
       "summary": {
-        "latest": 43.292,
-        "change": -0.611,
-        "change_pct": -1.392
+        "latest": 43.682,
+        "change": -0.221,
+        "change_pct": -0.503
       },
       "data": [
         {
@@ -6214,7 +6214,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 43.292
+          "value": 43.682
         }
       ]
     }
@@ -6234,7 +6234,7 @@
   "news": [],
   "summary": {
     "text": null,
-    "generated_at": "2026-12-13 09:52 JST",
+    "generated_at": "2026-12-13 14:42 JST",
     "error": null
   },
   "notes": {
