@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 01:07 JST",
+  "updated_at": "2026-12-25 04:05 JST",
   "days": 183,
   "series": [
     {
@@ -3119,9 +3119,9 @@
       "label": "米ドル/円",
       "unit": "JPY per USD",
       "summary": {
-        "latest": 161.961,
-        "change": 0.352,
-        "change_pct": 0.218
+        "latest": 161.9,
+        "change": 0.291,
+        "change_pct": 0.18
       },
       "data": [
         {
@@ -3650,7 +3650,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 161.961
+          "value": 161.9
         }
       ]
     },
@@ -3659,9 +3659,9 @@
       "label": "ユーロ/円",
       "unit": "JPY per EUR",
       "summary": {
-        "latest": 173.383,
-        "change": 0.443,
-        "change_pct": 0.256
+        "latest": 173.372,
+        "change": 0.432,
+        "change_pct": 0.25
       },
       "data": [
         {
@@ -4190,7 +4190,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 173.383
+          "value": 173.372
         }
       ]
     },
@@ -4201,7 +4201,7 @@
       "summary": {
         "latest": 1.071,
         "change": 0.001,
-        "change_pct": 0.056
+        "change_pct": 0.088
       },
       "data": [
         {
@@ -4739,9 +4739,9 @@
       "label": "WTI原油",
       "unit": "USD/barrel",
       "summary": {
-        "latest": 80.86,
-        "change": -0.43,
-        "change_pct": -0.529
+        "latest": 80.93,
+        "change": -0.36,
+        "change_pct": -0.443
       },
       "data": [
         {
@@ -5258,7 +5258,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 80.86
+          "value": 80.93
         }
       ]
     },
@@ -5267,9 +5267,9 @@
       "label": "金",
       "unit": "USD/oz",
       "summary": {
-        "latest": 3648.9,
-        "change": 30.3,
-        "change_pct": 0.837
+        "latest": 3646.7,
+        "change": 28.1,
+        "change_pct": 0.777
       },
       "data": [
         {
@@ -5786,7 +5786,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 3648.9
+          "value": 3646.7
         }
       ]
     },
@@ -5795,9 +5795,9 @@
       "label": "銀",
       "unit": "USD/oz",
       "summary": {
-        "latest": 42.73,
-        "change": 1.269,
-        "change_pct": 3.061
+        "latest": 42.753,
+        "change": 1.292,
+        "change_pct": 3.116
       },
       "data": [
         {
@@ -6314,7 +6314,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 42.73
+          "value": 42.753
         }
       ]
     }
@@ -6334,7 +6334,7 @@
   "news": [],
   "summary": {
     "text": null,
-    "generated_at": "2026-12-25 01:07 JST",
+    "generated_at": "2026-12-25 04:05 JST",
     "error": null
   },
   "notes": {
