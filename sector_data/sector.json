@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 20:13",
+  "updated_at": "2027-01-01 20:13",
   "markets": [
     "all",
     "プライム",
@@ -56989,7 +56989,7 @@
                 "1d": 0.0,
                 "1w": 0.0,
                 "1m": 0.0,
-                "6m": 0.0
+                "6m": null
               },
               "history_path": "sector_data/series/172A.csv"
             },
@@ -58905,7 +58905,7 @@
                 "1d": 0.08,
                 "1w": 0.15,
                 "1m": 0.23,
-                "6m": 39.98
+                "6m": null
               },
               "history_path": "sector_data/series/2997.csv"
             },
@@ -59145,7 +59145,7 @@
                 "1d": 0.0,
                 "1w": 0.0,
                 "1m": 0.0,
-                "6m": 0.0
+                "6m": null
               },
               "history_path": "sector_data/series/172A.csv"
             },
@@ -60547,7 +60547,7 @@
           "returns": {
             "1w": 2.06,
             "1m": -2.3,
-            "6m": -3.49,
+            "6m": -3.84,
             "1d": -0.57
           },
           "stocks": [
@@ -60757,7 +60757,7 @@
                 "1d": 0.08,
                 "1w": 0.15,
                 "1m": 0.23,
-                "6m": 39.98
+                "6m": null
               },
               "history_path": "sector_data/series/2997.csv"
             },
@@ -63386,7 +63386,7 @@
           "market_cap": 262839.3,
           "returns": {
             "1w": 2.75,
-            "1m": 4.77,
+            "1m": 4.78,
             "6m": 33.71,
             "1d": 1.12
           },
@@ -64824,9 +64824,9 @@
               "market_cap_oku": 13.5,
               "current_close": 902.0,
               "returns": {
-                "1d": 1.58,
-                "1w": -7.01,
-                "1m": -15.15,
+                "1d": null,
+                "1w": null,
+                "1m": null,
                 "6m": null
               },
               "history_path": "sector_data/series/7878.csv"
@@ -65102,8 +65102,8 @@
         "スタンダード": {
           "market_cap": 5954.7,
           "returns": {
-            "1w": 2.2,
-            "1m": 2.07,
+            "1w": 2.22,
+            "1m": 2.11,
             "6m": -0.4,
             "1d": 0.63
           },
@@ -65896,9 +65896,9 @@
               "market_cap_oku": 13.5,
               "current_close": 902.0,
               "returns": {
-                "1d": 1.58,
-                "1w": -7.01,
-                "1m": -15.15,
+                "1d": null,
+                "1w": null,
+                "1m": null,
                 "6m": null
               },
               "history_path": "sector_data/series/7878.csv"
@@ -85624,8 +85624,8 @@
               "returns": {
                 "1d": 2.9,
                 "1w": 2.71,
-                "1m": 3.36,
-                "6m": -8.34
+                "1m": 8.53,
+                "6m": -3.75
               },
               "history_path": "sector_data/series/6282.csv"
             },
@@ -87641,8 +87641,8 @@
           "market_cap": 0,
           "returns": {
             "1w": 2.05,
-            "1m": 6.64,
-            "6m": -5.23,
+            "1m": 6.69,
+            "6m": -5.19,
             "1d": -0.5
           },
           "stocks": [
@@ -88196,8 +88196,8 @@
               "returns": {
                 "1d": 2.9,
                 "1w": 2.71,
-                "1m": 3.36,
-                "6m": -8.34
+                "1m": 8.53,
+                "6m": -3.75
               },
               "history_path": "sector_data/series/6282.csv"
             },
